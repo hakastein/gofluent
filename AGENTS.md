@@ -1,4 +1,4 @@
-# CLAUDE.md — gofluent
+# AGENTS.md — gofluent
 
 Guidance for Claude Code and other AI assistants working in this repository. The
 durable documentation lives in the standard places — read those first:
